@@ -1,0 +1,16 @@
+diff --git a/togeojson.js b/togeojson.js
+index 73f870e246d78ab2453c35d41bfe326bb6458fdc..53503aadfa0d15e89a27dcc8db825d3f968c582e 100644
+--- a/togeojson.js
++++ b/togeojson.js
+@@ -1,3 +1,4 @@
++import { XMLSerializer } from '@xmldom/xmldom'
+ var toGeoJSON = (function() {
+     'use strict';
+ 
+@@ -456,4 +457,5 @@ var toGeoJSON = (function() {
+     return t;
+ })();
+ 
+-if (typeof module !== 'undefined') module.exports = toGeoJSON;
++// if (typeof module !== 'undefined') module.exports = toGeoJSON;
++export default toGeoJSON;

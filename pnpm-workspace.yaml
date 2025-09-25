@@ -1,0 +1,5 @@
+onlyBuiltDependencies:
+  - workerd
+
+patchedDependencies:
+  '@mapbox/togeojson': patches/@mapbox__togeojson.patch
